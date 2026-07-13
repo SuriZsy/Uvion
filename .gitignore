@@ -1,0 +1,23 @@
+*.log
+*.out.log
+*.err.log
+outputs/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local model weights / generated ML artifacts.
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.gguf
+!lora-models/README.md
+
+# Local reference/tooling folders kept outside the first GitHub sync.
+FunClip/
+
+# Large font source folders.
+font/kakao/**/sources/

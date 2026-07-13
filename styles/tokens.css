@@ -1,0 +1,108 @@
+@font-face {
+  font-family: "OPPO Sans";
+  src: url("../font/OPPO Sans/OPPO Sans 4.0.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("../font/Outfit/outfit-latin-400-normal.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("../font/Outfit/outfit-latin-600-normal.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kakao Big Sans";
+  src: url("../font/kakao/Kakao-Big-Sans/fonts/KakaoBigSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "XinYuGongZhangJiaSongA";
+  src: url("../font/新愚公装甲宋A.ttf") format("truetype");
+  font-weight: 900;
+  font-display: swap;
+}
+
+:root {
+  --bg-page: #fefefe;
+  --bg-surface: #ffffff;
+  --bg-elevated: #fafafa;
+  --bg-muted: #f4f5f6;
+  --bg-active: #f3f4f5;
+  --surface-glass: rgba(255, 255, 255, 0.92);
+  --surface-glass-soft: rgba(255, 255, 255, 0.88);
+  --hero-wash: rgba(255, 255, 255, 0.86);
+  --border: #d2d4d7;
+  --border-strong: #bdbdbd;
+  --text-primary: #0f1115;
+  --text-secondary: #2d2d2d;
+  --text-tertiary: #8a8f98;
+  --accent: #5f3fff;
+  --accent-hover: #4b35e8;
+  --action-blue: #5551ff;
+  --electric-blue: #007aff;
+  --accent-soft: #ece9ff;
+  --accent-glow: rgba(95, 63, 255, 0.1);
+  --accent-line: rgba(95, 63, 255, 0.18);
+  --accent-rare: #ffd21f;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  --shadow-sm: none;
+  --shadow-md: 0 1px 0 rgba(21, 26, 35, 0.04);
+  --shadow-lg: 0 12px 34px rgba(21, 26, 35, 0.055);
+
+  --font-cn: "OPPO Sans", system-ui, sans-serif;
+  --font-latin: "Outfit", system-ui, sans-serif;
+  --font-kr: "Kakao Big Sans", "OPPO Sans", system-ui, sans-serif;
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.3s ease;
+}
+
+[data-theme="dark"] {
+  --bg-page: #10131a;
+  --bg-surface: #171b24;
+  --bg-elevated: #202632;
+  --bg-muted: #262d3a;
+  --bg-active: #323a48;
+  --surface-glass: rgba(23, 27, 36, 0.86);
+  --surface-glass-soft: rgba(23, 27, 36, 0.78);
+  --hero-wash: rgba(32, 38, 50, 0.72);
+  --border: #303746;
+  --border-strong: #424b5d;
+  --text-primary: #f3f4f6;
+  --text-secondary: #b6beca;
+  --text-tertiary: #848d9c;
+  --accent: #6f8cff;
+  --accent-hover: #8aa1ff;
+  --accent-soft: rgba(132, 141, 156, 0.18);
+  --accent-glow: rgba(243, 244, 246, 0.08);
+  --accent-line: rgba(243, 244, 246, 0.16);
+  --accent-rare: #ffd84a;
+}
